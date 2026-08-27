@@ -1,0 +1,22 @@
+{
+  "name": "eduagent-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "dependencies": {
+    "@vitejs/plugin-vue": "^5.2.1",
+    "vite": "^6.0.3",
+    "vue": "^3.5.13",
+    "vue-router": "^4.5.0",
+    "echarts": "^5.5.1",
+    "mermaid": "^11.4.1",
+    "markdown-it": "^14.1.0",
+    "lucide-vue-next": "^0.468.0"
+  },
+  "devDependencies": {}
+}

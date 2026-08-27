@@ -1,0 +1,46 @@
+# Python
+backend/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.coverage
+
+# Runtime data
+backend/data/eduagent.db
+backend/data/exports/
+backend/data/uploads/
+backend/data/runtime_llm_config.json
+backend/data/runtime_iflytek_config.json
+backend/data/runtime_learning_session.json
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Environment
+.env
+.env.*
+!.env.example
+!frontend/.env.example
+
+# Local editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+tmp/
+*.log
+*.tmp
+
+# Local submission packages and large media
+参赛提交材料_51017192/
+*.zip
+*.7z
+*.rar
+*.mp4
+*.mov
+*.avi
